@@ -1,0 +1,16 @@
+{
+	"name": "adf-caresync-18",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "b083c4d1-bf67-40e4-bcd9-09c437fa291a",
+		"tenantId": "c9833b27-e8f2-46e4-8cbd-e89af4878e3d"
+	}
+}
